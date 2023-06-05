@@ -20,7 +20,7 @@ De Voorhoede is een digital agency die websites en apps bouwt voor blije bezoeke
 Ze hanteren een heldere projectaanpak: Inventory → Discovery → Delivery → Support. Ze beginnen klein met wat nodig is, en breiden uit op basis van de wensen van klant en gebruikers. Ze zetten technologie in op het scherpst van de snede. Ze werken samen met partijen die dezelfde doelen en waarden hebben. Ze leiden elkaar op tot experts. Met hart en handen.
 
 # 3. Opdrachtomschrijving
-Een zoekfunctionaliteit maken voor de Voorhoede website doormiddel van GraphQL.
+De opdracht die we gekregen hebben is het maken van een zoekfunctionaliteit voor de Voorhoede website doormiddel van GraphQL. GraphQL is een querytaal waarmee over meerdere API's (application programming interfaces) tegelijk gezocht en gewerkt kan worden. Deze taal zorgt ervoor dat clients precies de gegevens krijgen waar ze om vragen en niet meer dan dat.
 
 # 4. Aanleiding
 
