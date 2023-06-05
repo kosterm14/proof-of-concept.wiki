@@ -2,7 +2,7 @@
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/769ab100-de92-412e-8d28-3ac749638a07)
 
 ## Briefing
-We kregen een briefing van De Voorhoede over de opdracht die ze ons gaven.
+We kregen een briefing van De Voorhoede (Declan en Victor) over de opdracht die ze ons gaven.
 Ik heb hier een debriefing van gemaakt om de opdracht zo duidelijker te maken.
 
 <img src= "https://github.com/kosterm14/proof-of-concept/assets/61830362/ecafb080-742c-4415-97ec-d98ccd7e91e3" width= 30%>
