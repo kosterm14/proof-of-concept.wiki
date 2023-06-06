@@ -11,6 +11,12 @@ Hierboven zijn de debriefing punten ruw opgeschreven op papier. Ik heb deze uitg
 
 Deze debriefing is [hier](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing) te vinden.
 
+## Miro
+
+We hebben een miro board gemaakt waarin we alles wat geleerd hebben in elke fase van het Dev-life cycle.
+
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/fa5a1a0b-2e3b-462b-839e-4fa0bc858dee)
 
-![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/99fa9fe8-73ce-4f76-94e2-b58eda5680a1)
+Ook hebben we de mogelijke bewijslast besproken voor de verschillende gedragscriteria.
+
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/7afd040d-7176-4363-8ba6-260984127051)
