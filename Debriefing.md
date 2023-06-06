@@ -12,6 +12,8 @@ Versie 1.0
 Contactpersonen:<br>
 * Declan Rek <br>
 declan@voorhoede.nl
+* Victor Zumpolle <br>
+victor@voorhoede.nl
 
 Datum Aanvraag:
 05 Juni 2023 <br>
