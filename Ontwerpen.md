@@ -4,3 +4,9 @@ De opdrachtgever heeft een ontwerp geleverd voor ons. Ze gaven aan dat je dit on
 https://www.figma.com/file/rSaAfn3gDqHdOC1FeDDMIL/Blogposts-page?type=design&node-id=0-1
 
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/2aa77c63-174b-45f6-be5f-168be3ead55b)
+
+## Mobile First
+Aangezien er geen mobiele ontwerpen geleverd waren heb ik er zelf een gemaakt met de geleverde ontwerpen als richtlijn.
+
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/a3e1b397-9dc7-4818-a600-7ccb87c81b80)
+
