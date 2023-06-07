@@ -1,5 +1,5 @@
 ## Figma ontwerp
-De opdrachtgever heeft een ontwerp geleverd voor ons. Ze gaven aan dat je dit ontwerp niet per se hoefde te volgen. Het is meer bedoelt als een richtlijn. Ik ga dit ontwerp volgen maar zelf dingen eraan toevoegen die me beter lijken.
+De opdrachtgever heeft een ontwerp geleverd voor ons. Ze gaven aan dat je dit ontwerp niet per se hoefde te volgen. Het is meer bedoelt als een richtlijn. Ik ga dit ontwerp volgen maar zelf dingen eraan toevoegen en of veranderen die me beter lijken.
 
 https://www.figma.com/file/rSaAfn3gDqHdOC1FeDDMIL/Blogposts-page?type=design&node-id=0-1
 
