@@ -15,8 +15,8 @@ Deze debriefing is [hier](https://github.com/kosterm14/proof-of-concept/wiki/Deb
 
 We hebben een miro board gemaakt waarin we alles wat geleerd hebben in elke fase van het Dev-life cycle.
 
-![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/fa5a1a0b-2e3b-462b-839e-4fa0bc858dee)
+<img src= "https://github.com/kosterm14/proof-of-concept/assets/61830362/fa5a1a0b-2e3b-462b-839e-4fa0bc858dee" width= 500px>
 
 Ook hebben we de mogelijke bewijslast besproken voor de verschillende gedragscriteria.
 
-![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/7afd040d-7176-4363-8ba6-260984127051)
+<img src= "https://github.com/kosterm14/proof-of-concept/assets/61830362/7afd040d-7176-4363-8ba6-260984127051" width= 500px>
