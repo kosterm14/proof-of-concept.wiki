@@ -74,7 +74,7 @@ Noodzakelijk om te kunnen starten aan deze opdracht is het bronmateriaal. Dit is
 
 De Voorhoede is een digital agency dat zowel, websites en apps bouwt voor opdrachtgevers, als, bestaande web-teams helpt en adviseert. Dit zorgt ervoor dat de website gebruikt zal worden door zowel mensen met en zonder codeer ervaring. Ik zal de website dus niet bouwen met een specifieke doelgroep in gedachte.
 
-De gebruiker van de website is iemand die specifieke data wil vinden op hun pagina.
+De gebruiker van de website is iemand die een specifieke blog wil vinden op hun pagina.
 
 # 9. Relatie met andere projecten
 > Elk project staat in relatie tot een ander project
