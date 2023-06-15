@@ -10,3 +10,8 @@ Aangezien er geen mobiele ontwerpen geleverd waren heb ik er zelf een gemaakt me
 
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/a3e1b397-9dc7-4818-a600-7ccb87c81b80)
 
+Na de zero state opdracht besloot ik een nieuw ontwerp uit te werken.
+
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/a632d99d-5bcd-4cf5-a704-58285a893640)
+
+
