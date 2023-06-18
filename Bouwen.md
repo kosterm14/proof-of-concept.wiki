@@ -75,3 +75,5 @@ We maken gebruik van een sandbox om de query code in te schrijven. Deze sandbox 
     </main>
     </body>
 ```
+
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/90c4208a-7094-4216-93bf-1b86613c3d84)
