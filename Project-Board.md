@@ -56,14 +56,14 @@ Als ik het werk gecheckt heb en het voldoet aan het niveau wat ik naar streef, w
 ## Labels
 Ik vond het na het verkleinen van de taken nog een beetje onduidelijk welke bite sized taken nou bij welke taak op de Backlog hoorde. Dit hebben ik gefixt door labels te maken en die toe te voegen aan de taken om zo bijbehorende taken samen te groeperen. (Dit heb ik gedaan voor alle taken niet alleen in de Backlog natuurlijk).
 
-![image](https://user-images.githubusercontent.com/61830362/233792991-d88a0f86-4975-47e0-b9fa-4a47a94924c3.png)
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/d69533e3-5460-4bf2-a99f-cf3178c2bc13)
 
 ## MoScoW
 Hierna heb ik ook labels gemaakt voor de prioriteit van de taak. Ik hanteerde hierbij de MoScoW methode.
 
-![image](https://user-images.githubusercontent.com/61830362/233792874-ea11d00c-a288-44b0-9a9a-6f1ce8c87034.png)
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/63cd50b5-a690-4d69-8bc9-436583e42cf4)
 
 ## Story Points
 Ten slot heb ik elke taak op een schaal van 1-5 een moeilijkheid gegeven. Dit deed ik doormiddel van story points. Hierbij is een taak met 1 story point relatief makkelijk of snel te doen en een taak met 5 story point relatief moeilijk of kost het veel tijd.
 
-![image](https://user-images.githubusercontent.com/61830362/233793147-727d70bd-7259-4935-904d-bc26c1054d72.png)
+![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/336792cd-d599-4147-bdd6-7e919c1b8923)
