@@ -2,11 +2,11 @@
 
 ### Inhoudsopgave
 
-* Introductie
-* Project Boards
-* Labels
-* MoScoW
-* Story Points
+* [Introductie](https://github.com/kosterm14/proof-of-concept/wiki/Project-Board#introductie)
+* [Project Boards](https://github.com/kosterm14/proof-of-concept/wiki/Project-Board#project-boards)
+* [Labels](https://github.com/kosterm14/proof-of-concept/wiki/Project-Board#labels)
+* [MoScoW](https://github.com/kosterm14/proof-of-concept/wiki/Project-Board#moscow)
+* [Story Points](https://github.com/kosterm14/proof-of-concept/wiki/Project-Board#story-points)
 
 ## Introductie
 Ik heb twee voorgaande projecten gebruik gemaakt van project boards en vond dit erg handig. Dit is de reden dat ik nu weer gebruik ga maken van een project board.
