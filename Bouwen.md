@@ -1,3 +1,7 @@
+* [GraphQL](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#graphql)
+* [Playground](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#playground)
+* [Javascript](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#javascript)
+
 ## GraphQL
 
 De Voorhoede heeft ervoor gekozen om gebruik te maken van GraphQL in plaats van een REST API. Dit omdat het specifieker is.
