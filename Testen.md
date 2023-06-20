@@ -1,6 +1,6 @@
-* Check-in Opdrachtgever (15/06)
-* Code/Design Review (16/06)
-* Demo Opdrachtgever (22/06)
+* [Check-in Opdrachtgever (15/06)](https://github.com/kosterm14/proof-of-concept/wiki/Testen#check-in-opdrachtgever-1506)
+* [Code/Design Review (16/06)](https://github.com/kosterm14/proof-of-concept/wiki/Testen#codedesign-review-1606)
+* [Demo Opdrachtgever (22/06)](https://github.com/kosterm14/proof-of-concept/wiki/Testen#demo-opdrachtgever-2206)
 
 ## Check-in Opdrachtgever (15/06)
 Ik heb mijn werk vandaag opgestuurd naar mijn opdrachtgever voor feedback. Hij heeft hier niet op gereageerd.
