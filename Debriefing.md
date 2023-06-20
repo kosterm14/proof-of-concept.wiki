@@ -4,6 +4,16 @@ Project: De Voorhoede <br>
 Opdrachtgever: Declan Rek <br>
 Versie 1.0
 
+* Contactgegevens
+* Achtergrondinformatie
+* Opdrachtomschrijving
+* Aanleiding
+* Doelstelling
+* Oplevering
+* Randvoorwaarden
+* Gebruikers van het eindresultaat
+* Relatie met andere projecten
+
 # 1. Contactgegevens
 > Voor welke organisatie?
 
