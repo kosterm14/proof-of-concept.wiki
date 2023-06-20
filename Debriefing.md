@@ -4,15 +4,15 @@ Project: De Voorhoede <br>
 Opdrachtgever: Declan Rek <br>
 Versie 1.0
 
-* Contactgegevens
-* Achtergrondinformatie
-* Opdrachtomschrijving
-* Aanleiding
-* Doelstelling
-* Oplevering
-* Randvoorwaarden
-* Gebruikers van het eindresultaat
-* Relatie met andere projecten
+* [Contactgegevens](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#1-contactgegevens)
+* [Achtergrondinformatie](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#2-achtergrondinformatie)
+* [Opdrachtomschrijving](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#3-opdrachtomschrijving)
+* [Aanleiding](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#4-aanleiding)
+* [Doelstelling](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#5-doelstelling)
+* [Oplevering](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#6-oplevering)
+* [Randvoorwaarden](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#7-randvoorwaarden)
+* [Gebruikers van het eindresultaat](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#8-gebruikers-van-het-eindresultaat)
+* [Relatie met andere projecten](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing#9-relatie-met-andere-projecten)
 
 # 1. Contactgegevens
 > Voor welke organisatie?
