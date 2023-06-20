@@ -3,17 +3,17 @@
 ### Inhoudsopgave
 
 * Introductie
-* Onderbouwing Keuze
 * Project Boards
 * Labels
 * MoScoW
 * Story Points
 
 ## Introductie
+Ik heb twee voorgaande projecten gebruik gemaakt van project boards en vond dit erg handig. Dit is de reden dat ik nu weer gebruik ga maken van een project board.
 
+In een vorige sprint had ik een heel uitgebreid project board gemaakt waarin alle taken opgesplitst waren in bite-sized taken. Dit was erg handig om te weten waar ik moest beginnen maar ik liepen er uiteindelijk tegen aan dat ik te veel taken hadden gemaakt en deze niet af konden krijgen.
 
-## Onderbouwing Keuze
-
+In een andere sprint hadden ik juist het probleem niet te weten waar ik moest beginnen doordat de taken te groot waren. Ik probeer deze keer de sweet spot te vinden.
 
 ## Project Boards
 Ik begon door drie boards toe te voegen aan de standaard drie die GitHub voor je maakt. Ik noemde deze:
