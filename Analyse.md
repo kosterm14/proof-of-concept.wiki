@@ -1,9 +1,9 @@
 * [De Opdrachtgever](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#de-opdrachtgever)
 * [Briefing](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#briefing)
 * [Miro](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#miro)
-* De Opdracht
-* Doel van de opdracht
-* Definition of Done
+* [De Opdracht](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#de-opdracht)
+* [Doel van de opdracht](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#doel-van-de-opdracht)
+* [Definition of Done](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#definition-of-done)
 
 ## De Opdrachtgever
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/769ab100-de92-412e-8d28-3ac749638a07)
