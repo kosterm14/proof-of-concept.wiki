@@ -15,4 +15,6 @@ Na de [zero state opdracht](https://github.com/kosterm14/proof-of-concept-zero-s
 
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/a632d99d-5bcd-4cf5-a704-58285a893640)
 
+Ik heb dit ontwerp daarna uitgewerkt in code.
 
+![image](https://github.com/kosterm14/proof-of-concept-zero-state/assets/61830362/3130ff88-9c3c-40fc-bb24-3df586022015)
