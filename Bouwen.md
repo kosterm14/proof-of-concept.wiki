@@ -14,6 +14,57 @@ We maken gebruik van een sandbox om de query code in te schrijven. Deze sandbox 
 
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/b777b70b-27af-4cc5-a5b9-2d7e81e7ecae)
 
+## Javascript
+``` js
+const query = `
+    query BlogpostSearch($query: String!) {
+        allBlogPosts (filter: { title: { matches: { pattern: $query } } } ) {
+            title
+        }
+    }
+`
+
+const variables = {
+    query: 'html and css'
+}
+
+fetch('https://graphql.datocms.com/', {
+    method: 'POST',
+    headers: {
+        Authorization: '10a0ae10c2d6418c1acd4346de9329'
+    },
+    body: JSON.stringify({  
+        query,
+        variables,
+    })
+})
+
+.then(response => response.json())
+.then(data => {
+    // Extract the blog post titles from the response
+    const blogPosts = data.data.allBlogPosts;
+
+    // Get the HTML element where you want to display the blog post titles
+    const blogPostsContainer = document.getElementById('blogPosts-mobile');
+
+    // Generate HTML content with the blog post titles
+    const htmlContent = blogPosts.map(blogPost => `<p>${blogPost.title}</p>`).join('');
+
+    // Update the HTML element with the generated content
+    blogPostsContainer.innerHTML = htmlContent;
+})
+.catch(error => {
+    console.error('Error fetching GraphQL data:', error);
+});
+```
+
+``` html
+<section class="blog">
+        <p class="pblog" id="blogPosts-mobile"></p>
+        <p>By Declan</p>
+    </section>
+```
+
 ## Mobile First
 ``` html
 <section class="search">
