@@ -1,6 +1,6 @@
-* De Opdrachtgever
-* Briefing
-* Miro
+* [De Opdrachtgever](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#de-opdrachtgever)
+* [Briefing](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#briefing)
+* [Miro](https://github.com/kosterm14/proof-of-concept/wiki/Analyse#miro)
 
 ## De Opdrachtgever
 ![image](https://github.com/kosterm14/proof-of-concept/assets/61830362/769ab100-de92-412e-8d28-3ac749638a07)
