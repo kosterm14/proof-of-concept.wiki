@@ -1,10 +1,10 @@
 ## Navigeer door deze wiki heen.
-* 👁 [Analyse](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Analyse)
-* 📝 [Ontwerp](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Ontwerpen)
-* 🛠 [Bouwen](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Bouwen)
-* 📲 [Integreren](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Integreren)
-* 💻 [Testen](https://github.com/kosterm14/connecting-people-my-first-chatroom/wiki/Testen)
+* 👁 [Analyse](https://github.com/kosterm14/proof-of-concept/wiki/Analyse)
+* 📝 [Ontwerp](https://github.com/kosterm14/proof-of-concept/wiki/Ontwerpen)
+* 🛠 [Bouwen](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen)
+* 📲 [Integreren](https://github.com/kosterm14/proof-of-concept/wiki/Integreren)
+* 💻 [Testen](https://github.com/kosterm14/proof-of-concept/wiki/Testen)
 
 ## Navigeer door deze Repository heen.
-* 💻 [Code](https://github.com/kosterm14/connecting-people-my-first-chatroom)
-* ❌ [Issues](https://github.com/kosterm14/connecting-people-my-first-chatroom/issues)
+* 💻 [Code](https://github.com/kosterm14/proof-of-concept)
+* ❌ [Issues](https://github.com/kosterm14/proof-of-concept/issues)
