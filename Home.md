@@ -1,6 +1,6 @@
 ## Navigeer door deze wiki heen.
 * 📝 [Debriefing](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing)
-* 🛠 Project Board
+* 🛠 [Project Board](https://github.com/kosterm14/proof-of-concept/wiki/Project-Board)
 * 👁 [Analyse](https://github.com/kosterm14/proof-of-concept/wiki/Analyse)
 * 📝 [Ontwerp](https://github.com/kosterm14/proof-of-concept/wiki/Ontwerpen)
 * 🛠 [Bouwen](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen)
