@@ -1,5 +1,5 @@
 ## Navigeer door deze wiki heen.
-* 📝 Debriefing
+* 📝 [Debriefing](https://github.com/kosterm14/proof-of-concept/wiki/Debriefing)
 * 🛠 Project Board
 * 👁 [Analyse](https://github.com/kosterm14/proof-of-concept/wiki/Analyse)
 * 📝 [Ontwerp](https://github.com/kosterm14/proof-of-concept/wiki/Ontwerpen)
