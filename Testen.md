@@ -11,3 +11,4 @@ We hadden vandaag een Code/Design review op school. Hier liet ik zien wat ik tot
 - Gebruik forms met fieldsets in plaats van sections
 
 ## Demo Opdrachtgever (22/06)
+We gingen vandaag naar de opdrachtgever om onze websites te laten zien. Ik heb mijn website en javascript laten zien aan Declan en hij gaf aan dat het er goed uit zag en dat ik goed gewerkt heb.
