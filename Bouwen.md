@@ -1,7 +1,6 @@
 * [GraphQL](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#graphql)
 * [Playground](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#playground)
 * [Javascript](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#javascript)
-* Zoekbalk
 
 ## GraphQL
 
@@ -108,5 +107,3 @@ function clearSearchResults() {
 ```
 
 Deze code zorgt ervoor dat er pas begonnen wordt met data uit de API halen als er minimaal 4 karakters in de query zitten. Dit heb ik gedaan omdat de opdrachtgever hierom vroeg.
-
-## Zoekbalk
