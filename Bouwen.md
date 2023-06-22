@@ -1,6 +1,7 @@
 * [GraphQL](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#graphql)
 * [Playground](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#playground)
 * [Javascript](https://github.com/kosterm14/proof-of-concept/wiki/Bouwen#javascript)
+* Zoekbalk
 
 ## GraphQL
 
