@@ -107,3 +107,5 @@ function clearSearchResults() {
 ```
 
 Deze code zorgt ervoor dat er pas begonnen wordt met data uit de API halen als er minimaal 4 karakters in de query zitten. Dit heb ik gedaan omdat de opdrachtgever hierom vroeg.
+
+## Zoekbalk
